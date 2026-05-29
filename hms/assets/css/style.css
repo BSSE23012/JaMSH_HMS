@@ -1,0 +1,133 @@
+/* assets/css/style.css */
+
+/* --- Global Resets & Defaults --- */
+body {
+    font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f8f9fa; /* Light grey background for overall page */
+  }
+  
+  a {
+    color: #0d6efd; /* Bootstrap primary blue */
+    text-decoration: none;
+  }
+  a:hover {
+    color: #0a58ca;
+    text-decoration: underline;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    margin-top: 0;
+    font-weight: 500; /* Slightly lighter than default bold */
+  }
+  
+  .container {
+      max-width: 1200px; /* Or your preferred max width */
+  }
+  
+  /* --- Navbar Enhancements (Optional) --- */
+  .navbar {
+    /* transition: background-color 0.3s ease-in-out; */
+  }
+  .navbar-brand {
+    font-weight: 600;
+    font-size: 1.4rem;
+  }
+  .nav-link.active, .dropdown-item.active {
+    font-weight: 600 !important; /* Ensure active links stand out */
+  }
+  
+  /* --- Card Styles --- */
+  .card {
+    border: 1px solid #e0e0e0; /* Lighter border for cards */
+    transition: box-shadow 0.3s ease-in-out, transform 0.2s ease-in-out;
+  }
+  .card:hover {
+    box-shadow: 0 .5rem 1.5rem rgba(0,0,0,.1) !important;
+    /* transform: translateY(-3px); */ /* Subtle lift on hover */
+  }
+  .card-header {
+    background-color: #f8f9fa; /* Consistent light header for cards */
+    font-weight: 500;
+  }
+  
+  /* --- Button Styles --- */
+  .btn {
+    border-radius: 0.3rem; /* Slightly more rounded buttons */
+    /* transition: all 0.2s ease-in-out; */
+  }
+  .btn-primary {
+      /* Consider custom primary color if Bootstrap default isn't desired */
+  }
+  
+  /* --- Form Elements --- */
+  .form-control, .form-select {
+      /* border-color: #ced4da; */ /* Standard Bootstrap border */
+  }
+  .form-control:focus, .form-select:focus {
+      border-color: #86b7fe; /* Bootstrap focus blue */
+      box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+  }
+  
+  /* --- Alert Messages --- */
+  .alert {
+      /* border-left-width: 5px; */ /* Add a thicker left border for emphasis */
+  }
+  
+  /* --- Helper Classes --- */
+  .text-primary { color: #0d6efd !important; }
+  .text-secondary { color: #6c757d !important; }
+  .text-success { color: #198754 !important; }
+  .text-danger { color: #dc3545 !important; }
+  .text-warning { color: #ffc107 !important; }
+  .text-info { color: #0dcaf0 !important; }
+  .text-light { color: #f8f9fa !important; }
+  .text-dark { color: #212529 !important; }
+  .text-muted { color: #6c757d !important; }
+  
+  .bg-primary-light { background-color: #cfe2ff; } /* Example light variant */
+  .bg-success-light { background-color: #d1e7dd; }
+  
+  /* --- Specific Page Sections (Example from guest_dashboard) --- */
+  .hero-section { /* For landing.html (index.php) */
+      /* background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../img/lobby3.jpeg') center center/cover no-repeat; */
+      min-height: 60vh; /* Adjust as needed */
+      color: #fff;
+  }
+  .auth-card { /* For landing.html (index.php) */
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+    border: none;
+  }
+  .auth-card:hover {
+    transform: translateY(-5px);
+  }
+  .role-icon { /* For landing.html (index.php) */
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  /* Sticky Footer (already in header.php inline style, but can be here) */
+  /* html, body { height: 100%; }
+  body {
+    display: flex;
+    flex-direction: column;
+  }
+  .footer {
+    margin-top: auto;
+    background-color: #343a40;
+    color: white;
+    padding: 1rem 0;
+  } */
+  
+  /* Room card specific styles from guest_rooms.php (if desired globally) */
+  .room-card img {
+      transition: transform 0.3s ease-in-out;
+  }
+  .room-card:hover img {
+      /* transform: scale(1.05); */ /* Slight zoom on image hover */
+  }
+  
+  /* Ensure images like default_facility.jpg are present or paths are correct */
